@@ -1,1 +1,390 @@
 
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Anomaly | SST Foundation</title>
+
+<style>
+
+:root {
+    --background: #101214;
+    --panel: #1a1e21;
+    --red: #b52d32;
+    --text: #dedede;
+    --muted: #858b91;
+    --border: #343a40;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: "Courier New", monospace;
+}
+
+/* HEADER */
+
+header {
+    background: #191d20;
+    padding: 25px 7%;
+    border-bottom: 3px solid var(--red);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    border: 3px solid var(--red);
+    border-radius: 50%;
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+    color: var(--red);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    letter-spacing: 3px;
+}
+
+header p {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+/* MAIN */
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+/* NAVIGATION */
+
+.back-button {
+    background: #24292d;
+    color: white;
+    border: 1px solid #555;
+    padding: 12px 18px;
+    font-family: inherit;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+.back-button:hover {
+    background: var(--red);
+}
+
+/* DOCUMENT HEADER */
+
+.document-header {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--red);
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.document-header h2 {
+    font-size: 28px;
+    color: var(--red);
+}
+
+.document-header h3 {
+    font-size: 22px;
+}
+
+.classification {
+    color: var(--red);
+    font-weight: bold;
+}
+
+/* NOTICE */
+
+.notice {
+    background: #29191a;
+    border-left: 4px solid var(--red);
+    padding: 15px;
+    margin-bottom: 25px;
+    font-size: 12px;
+}
+
+/* INFORMATION */
+
+.document-info {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    padding: 20px;
+    line-height: 1.8;
+    font-size: 13px;
+}
+
+.document-info p {
+    margin: 5px 0;
+}
+
+/* SECTIONS */
+
+.section {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.section h2 {
+    font-size: 15px;
+    color: var(--red);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 12px;
+}
+
+.section p {
+    line-height: 1.8;
+    font-size: 13px;
+}
+
+/* EDITABLE AREA */
+
+.editable {
+    outline: none;
+    min-height: 100px;
+}
+
+.editable:focus {
+    border-left: 2px solid var(--red);
+    padding-left: 10px;
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid var(--border);
+    text-align: center;
+    padding: 25px;
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 50px;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 18px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">SST</div>
+
+    <div>
+        <h1>SST FOUNDATION</h1>
+        <p>SECURE. STAND. TRUST.</p>
+    </div>
+
+</header>
+
+<main>
+
+<!-- RETURN BUTTON -->
+
+<button class="back-button"
+onclick="location.href='../index.html'">
+
+← RETURN TO DATABASE
+
+</button>
+
+
+<!-- DOCUMENT TITLE -->
+
+<div class="document-header">
+
+    <p>SST FOUNDATION // INTERNAL DATABASE</p>
+
+    <h2>EOWYN TANG SI YAN</h2>
+
+    <h3>DOCUMENT ID: SST-026</h3>
+
+    <p>
+        CLASSIFICATION:
+        <span class="classification">S3-02</span>
+    </p>
+
+</div>
+
+
+<!-- WARNING -->
+
+<div class="notice">
+
+    ⚠ RESTRICTED DOCUMENT
+
+    <br><br>
+
+    This document is intended for authorised SST Foundation personnel only.
+
+</div>
+
+
+<!-- GENERAL INFORMATION -->
+
+<div class="document-info">
+
+    <p><b>DOCUMENT ID:</b> SST-026</p>
+
+    <p><b>DESIGNATION:</b> EOWYN TANG SI YAN</p>
+
+    <p><b>CLASSIFICATION:</b> S3-02</p>
+
+    <p><b>DISCOVERY DATE:</b> [REDACTED]</p>
+
+    <p><b>DISCOVERY LOCATION:</b> [REDACTED]</p>
+
+    <p><b>RESPONSIBLE DEPARTMENT:</b> Research Division</p>
+
+    <p><b>STATUS:</b> Under Investigation</p>
+
+    <p><b>AUTHOR:</b> [YOUR NAME]</p>
+
+</div>
+
+
+<!-- DESCRIPTION -->
+
+<div class="section">
+
+    <h2>01 // DESCRIPTION</h2>
+
+    <div class="editable" contenteditable="true">
+
+        <p>
+            CCA - Applied Research Club (ARC) <br>
+            Favourite Subject: Science <br>
+            Best Friend: Most likely YU TING <br>
+            Gmail: eowyn_tang_si_yan@s2025.ssts.edu.sg <br>
+            House: Red <br>
+            Board: House <br>
+            Birthday: 24 September <br>
+
+        </p>
+
+        <p>
+            Went to Professor Donna Strickland's Talk (Nobel Prize Awardee). Not much is known about her. Must be monitored a bit more. Won an award in the Opportunity-X Science Fair 2026. Always tells Edwin to go kill himself. Wants to join the IDP Program. Plays Wordle in school. Uses Learning Device during break. Watches TikTok. Roommates with Yu Ting for OLE. Stayed overnight in SST to watch the World Cup 2026.Uses Pinterest nonstop during her free time to search for weird stuff. Watches YouTube Shorts and Instagram in school. Has an older (twin) brother.
+
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- DISCOVERY -->
+
+<div class="section">
+
+    <h2>02 // DISCOVERY</h2>
+
+    <div class="editable" contenteditable="true">
+
+        <p>
+            Leadership Board: Red House JHL <br>
+            Class Position: None <br>
+            TDP Position: None
+            CCA Position: None
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- CONTAINMENT -->
+
+<div class="section">
+
+    <h2>03 // NOTABLE RESOURCES</h2>
+
+    <div class="editable" contenteditable="true">
+
+        <p>
+            Google Site not discovered.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- OBSERVATIONS -->
+
+<div class="section">
+
+    <h2>04 // OBSERVATIONS</h2>
+
+    <div class="editable" contenteditable="true">
+
+        <p>
+            Subject seems to be quiet at all times.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- ADDITIONAL NOTES -->
+
+<div class="section">
+
+    <h2>05 // ADDITIONAL NOTES</h2>
+
+    <div class="editable" contenteditable="true">
+
+        <p>
+            Once reccommended the class to wear brainrot shirts.
+        </p>
+
+    </div>
+
+</div>
+
+
+<p style="color:#858b91;font-size:11px;text-align:center;">
+
+    END OF DOCUMENT // SST-026
+
+</p>
+
+</main>
+
+<footer>
+
+    SST FOUNDATION DATABASE
+
+    <br><br>
+
+    SECURE. STAND. TRUST.
+
+</footer>
+
+</body>
+</html>
+
