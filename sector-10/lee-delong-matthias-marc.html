@@ -1,0 +1,388 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LEE DELONG MATTHIAS MARC | SST Foundation</title>
+
+<style>
+
+:root {
+    --background: #101214;
+    --panel: #1a1e21;
+    --red: #b52d32;
+    --text: #dedede;
+    --muted: #858b91;
+    --border: #343a40;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: "Courier New", monospace;
+}
+
+/* HEADER */
+
+header {
+    background: #191d20;
+    padding: 25px 7%;
+    border-bottom: 3px solid var(--red);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    border: 3px solid var(--red);
+    border-radius: 50%;
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+    color: var(--red);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    letter-spacing: 3px;
+}
+
+header p {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+/* MAIN */
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+/* NAVIGATION */
+
+.back-button {
+    background: #24292d;
+    color: white;
+    border: 1px solid #555;
+    padding: 12px 18px;
+    font-family: inherit;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+.back-button:hover {
+    background: var(--red);
+}
+
+/* DOCUMENT HEADER */
+
+.document-header {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--red);
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.document-header h2 {
+    font-size: 28px;
+    color: var(--red);
+}
+
+.document-header h3 {
+    font-size: 22px;
+}
+
+.classification {
+    color: var(--red);
+    font-weight: bold;
+}
+
+/* NOTICE */
+
+.notice {
+    background: #29191a;
+    border-left: 4px solid var(--red);
+    padding: 15px;
+    margin-bottom: 25px;
+    font-size: 12px;
+}
+
+/* INFORMATION */
+
+.document-info {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    padding: 20px;
+    line-height: 1.8;
+    font-size: 13px;
+}
+
+.document-info p {
+    margin: 5px 0;
+}
+
+/* SECTIONS */
+
+.section {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.section h2 {
+    font-size: 15px;
+    color: var(--red);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 12px;
+}
+
+.section p {
+    line-height: 1.8;
+    font-size: 13px;
+}
+
+/* EDITABLE AREA */
+
+.editable {
+    outline: none;
+    min-height: 100px;
+}
+
+.editable:focus {
+    border-left: 2px solid var(--red);
+    padding-left: 10px;
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid var(--border);
+    text-align: center;
+    padding: 25px;
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 50px;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 18px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">SST</div>
+
+    <div>
+        <h1>SST FOUNDATION</h1>
+        <p>SECURE. STAND. TRUST.</p>
+    </div>
+
+</header>
+
+<main>
+
+<!-- RETURN BUTTON -->
+
+<button class="back-button"
+onclick="location.href='../index.html'">
+
+← RETURN TO DATABASE
+
+</button>
+
+
+<!-- DOCUMENT TITLE -->
+
+<div class="document-header">
+
+    <p>SST FOUNDATION // INTERNAL DATABASE</p>
+
+    <h2>LEE DELONG MATTHIAS MARC</h2>
+
+    <h3>DOCUMENT ID: SST-237</h3>
+
+    <p>
+        CLASSIFICATION:
+        <span class="classification">S3-10</span>
+    </p>
+
+</div>
+
+
+<!-- WARNING -->
+
+<div class="notice">
+
+    ⚠ RESTRICTED DOCUMENT
+
+    <br><br>
+
+    This document is intended for authorised SST Foundation personnel only.
+
+</div>
+
+
+<!-- GENERAL INFORMATION -->
+
+<div class="document-info">
+
+    <p><b>DOCUMENT ID:</b> SST-237</p>
+
+    <p><b>DESIGNATION:</b> LEE DELONG MATTHIAS MARC</p>
+
+    <p><b>CLASSIFICATION:</b> S3-10 (09)</p>
+
+    <p><b>DISCOVERY DATE:</b> [REDACTED]</p>
+
+    <p><b>DISCOVERY LOCATION:</b> [REDACTED]</p>
+
+    <p><b>RESPONSIBLE DEPARTMENT:</b> Cryptozoology Division</p>
+
+    <p><b>STATUS:</b> Under Investigation</p>
+
+    <p><b>AUTHOR:</b> [YOUR NAME]</p>
+
+</div>
+
+
+<!-- DESCRIPTION -->
+
+<div class="section">
+
+    <h2>01 // DESCRIPTION</h2>
+
+    <div class="editable" contenteditable="true">
+
+        <p>
+            CCA - Water Polo (Formerly Badminton) <br>
+            Favourite Subject: Unknown <br>
+            Best Friend: AARUSH <br>
+            Gmail: lee_delong_matthias_marc@s2025.ssts.edu.sg <br>
+            House: Red <br>
+            Board: None <br>
+            Birthday: 10 July <br>
+
+        </p>
+
+        <p>
+           Former class chairperson. Went to Robotics competitions in Primary school. Likes Legos. Has made a stop-motion using LEGO. Stayed back for class decorations. In SST Inc. Watches the Unstable SMP. Is very athletic; likes to do a lot of push-ups. In the S2-02 Government WhatsApp Chat Group. Roommates with Aarush for OLE. Plays Roblox. Play’s Neal.fun’s Sandbox. Plays Poki and Roblox. Has multiple siblings. CCA is around MOE Headquarters. Uses Instagram. Will be observed.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- DISCOVERY -->
+
+<div class="section">
+
+    <h2>02 // DISCOVERY</h2>
+
+    <div class="editable" contenteditable="true">
+
+        <p>
+            Leadership Board: None <br>
+            Class Position: None (Former Class Chairperson)<br>
+            TDP Position: None <br>
+            CCA Position: None
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- CONTAINMENT -->
+
+<div class="section">
+
+    <h2>03 // NOTABLE RESOURCES</h2>
+
+    <div class="editable" contenteditable="true">
+
+        <p>
+            Google Site discovered: https://sites.google.com/s2025.ssts.edu.sg/matthias-portfolio/
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- OBSERVATIONS -->
+
+<div class="section">
+
+    <h2>04 // OBSERVATIONS</h2>
+
+    <div class="editable" contenteditable="true">
+
+        <p>
+            Subject is considered to be a good fit for a PT partner, assuming that you can work with him on only monday, wednesday and friday.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- ADDITIONAL NOTES -->
+
+<div class="section">
+
+    <h2>05 // ADDITIONAL NOTES</h2>
+
+    <div class="editable" contenteditable="true">
+
+        <p>
+            He will snap at you if he does not like you and you try to talk with him.
+        </p>
+
+    </div>
+
+</div>
+
+
+<p style="color:#858b91;font-size:11px;text-align:center;">
+
+    END OF DOCUMENT // SST-237
+
+</p>
+
+</main>
+
+<footer>
+
+    SST FOUNDATION DATABASE
+
+    <br><br>
+
+    SECURE. STAND. TRUST.
+
+</footer>
+
+</body>
+</html>
